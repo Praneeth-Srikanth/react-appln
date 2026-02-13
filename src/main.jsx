@@ -14,5 +14,5 @@ import PostEx from './components/PostEx.jsx'
 import PutEx from './components/PutEx.jsx'
 import DeleteEx from './components/DeleteEx.jsx'
 createRoot(document.getElementById('root')).render(
-   <PutEx> </PutEx>,
+   <PutEx/>
 )
